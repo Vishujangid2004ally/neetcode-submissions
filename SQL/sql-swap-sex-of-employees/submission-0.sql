@@ -1,0 +1,5 @@
+-- Write your query below
+update salary
+set sex = case sex when 'm' then 'f' else 'm' end;
+
+select * from salary order by id;
